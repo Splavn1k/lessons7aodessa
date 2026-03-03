@@ -1,0 +1,35 @@
+body {
+  padding: 25px;
+  background-color: #fff;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.title {
+  color: #5C6AC4;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.dark-theme {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-theme a {
+  color: #80b3ff;
+}
+
+#toggleTheme {
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Уроки</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <button id="toggleTheme">Змінити тему</button>
+
+    <h1 class="title">Список уроків</h1>
+    <div id="lessons"></div>
+
+    <script>
+        const lessons = [
+            { url: "https://us04web.zoom.us/j/72024113847", title: "мистецтво" },
+            { url: "https://us04web.zoom.us/j/72931522218?pwd=jb0XqTI15Y2gESvoJdWeVBO8C5NQsu.1", title: "Зарубіжна література" },
+            { url: "https://us05web.zoom.us/j/8506961407?pwd=SHRwS1RUcDM0ZE9UWXlvME00WENoUT09&omn=81173225715", title: "Музика" },
+            { url: "https://us04web.zoom.us/j/2413961765?pwd=wfCBC8u0N7J7hHE3ffnh48amhsEqGY.1", title: "Добробут" },
+            { url: "https://us05web.zoom.us/j/2142699846?pwd=y5XDIdwfw1bNn1JXiu6Y25lTplUL37.1", title: "труди" }
+        ];
+
+        const container = document.getElementById('lessons');
+        lessons.forEach(({url, title}) => {
+            const link = document.createElement('a');
+            link.href = url;
+            link.textContent = title;
+            link.target = "_blank";
+            link.style.display = 'block';
+            link.style.marginBottom = '8px';
+            container.appendChild(link);
+        });
+
+        const toggleBtn = document.getElementById('toggleTheme');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+        });
+    </script>
+</body>
+</html>
